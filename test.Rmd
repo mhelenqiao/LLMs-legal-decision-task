@@ -1,0 +1,13 @@
+---
+title: "LLM LDM test"
+author: "HQ"
+date: "2026-10-09"
+output: html_document
+---
+
+```{r}
+source("R/run_juror.R")
+
+run_experiment("gpt-6-sol", dry_run = TRUE) 
+run_experiment("gpt-6-sol", iterations = 50) # every system prompt x case x condition, 50 times each
+```
